@@ -38,8 +38,12 @@ Hyperparameters
 > * Other evaluation indicators including precision and recall could not be calculated.
 
 ***
-## Environment
-requirements.txt
+## Environments
+Hardware
+```Google Colab with NVIDIA T4 GPU```
+***
+Software
+```requirements.txt```
 ```gluonnlp==0.8.0
 numpy>=1.23.5
 pandas==1.5.3
