@@ -6,6 +6,8 @@ Sentiment analysis is a natural language processing task that involves extractin
 **## Features**
 Model: KoBERT (pre-trained and fine-tuned)  https://github.com/SKTBrain/KoBERT
 Programming Language: Python
-Libraries: Transformers (Hugging Face), PyTorch, 
-Dataset: IMDb reviews, Twitter sentiment data, etc.
-Performance: Provides key evaluation metrics such as accuracy, F1 score
+Libraries: Transformers(Hugging Face), PyTorch, mxnet,gluonnlp
+Dataset: 감정대화말뭉치(최종데이터)_training.xlsx  
+https://aihub.or.kr/aihubdata/data/view.do?currMenu=&topMenu=&dataSetSn=263&aihubDataSe=extrldata
+Performance: Provides key evaluation metrics such as accuracy(0.597)
+
